@@ -1,1 +1,1 @@
-Part C: Image data 
+Text data classification
