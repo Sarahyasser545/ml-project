@@ -1,1 +1,1 @@
-Part B: Text data (classification)
+Part B: Image data classification (Flowers Recognition)
