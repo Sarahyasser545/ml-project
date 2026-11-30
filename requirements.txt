@@ -3,3 +3,8 @@ numpy
 matplotlib
 seaborn
 scikit-learn
+Pillow
+opencv-python
+scikit-image
+kagglehub
+joblib
