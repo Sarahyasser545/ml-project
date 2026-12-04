@@ -30,7 +30,6 @@ df = pd.read_csv('spam.csv', encoding='latin-1')
 df = df[['v1', 'v2']]
 df.columns = ['label', 'text']
 
-# [تعديل 1] مسح التكرار المتطابق والمتكرر بـ labels مختلفة قبل التنظيف
 dup_before = df.duplicated().sum()
 df = df.drop_duplicates()
 conflict_before = df.duplicated(subset=['text']).sum()
