@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 import joblib
@@ -29,14 +28,11 @@ def predict_car_price(car, models):
 
     meta = models["meta"]
 
-    # Convert model year into vehicle age using the same reference year.
     car["age"] = meta["current_year"] - car["model_year"]
 
-    # Build a DataFrame with the exact training column order.
     row = pd.DataFrame([car])
     row = row.reindex(columns=meta["raw_input_columns"])
 
-    # Apply the saved preprocessing pipeline.
     X_new = models["preprocessor"].transform(row)
 
     predictions = {}
