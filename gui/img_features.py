@@ -6,7 +6,8 @@ import numpy as np
 from PIL import Image
 from skimage.feature import hog, local_binary_pattern
 
-MODELS_DIR = Path(__file__).resolve().parent.parent / "models" / "part B"
+
+MODELS_DIR = Path(file).resolve().parent.parent / "models" / "Part B"
 
 sift = cv2.SIFT_create()
 
